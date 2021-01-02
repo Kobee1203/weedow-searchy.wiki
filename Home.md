@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="">
-        <img src="./docs/images/logo/logo.png" alt="Spring Data Search" />
+        <img src="https://github.com/Kobee1203/spring-data-search/blob/master/docs/images/logo/logo.png?raw=true" alt="Spring Data Search" />
     </a>
 </p>
 
@@ -13,7 +13,7 @@ Spring Data Search provides an advanced search engine that does not require the 
 
 We can search on any field, combine multiple criteria to refine the search, and even search on nested fields. 
 
-![Query GIF](../docs/images/query.gif)
+![Query GIF](https://github.com/Kobee1203/spring-data-search/blob/master/docs/images/query.gif?raw=true)
 
 ## Why use Spring Data Search?
 [Spring Data Rest](https://spring.io/projects/spring-data-rest) builds on top of the Spring Data repositories and automatically exports those as REST resources. 
