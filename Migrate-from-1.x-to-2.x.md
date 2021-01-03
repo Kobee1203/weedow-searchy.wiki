@@ -39,7 +39,7 @@ But this is not enough.\
 To know how to use this new API, please read the following section about it: https://github.com/Kobee1203/spring-data-search#specification-executor
 
 ### About JpaSpecificationExecutorFactory
-`JpaSpecificationExecutorFactory` has been moved to the 'jpa' module, and has been modified. It no longer uses Spring's [JpaSpecificationExecutor](https://docs.spring.io/spring-data/jpa/docs/current/api/org/springframework/data/jpa/repository/JpaSpecificationExecutor.html).
+`JpaSpecificationExecutorFactory` has been moved to the [JPA Module](https://github.com/Kobee1203/spring-data-search/tree/master/jpa), and has been modified. It no longer uses Spring's [JpaSpecificationExecutor](https://docs.spring.io/spring-data/jpa/docs/current/api/org/springframework/data/jpa/repository/JpaSpecificationExecutor.html).
 It uses the new class `com.weedow.spring.data.search.jpa.query.specification.JpaSpecificationExecutor`.
 
 So the case where _an exception may be thrown if the SearchDescriptor Bean is initialized before JpaSpecificationExecutorFactory_ is no longer relevant.
